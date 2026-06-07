@@ -7,6 +7,65 @@ body{
     display: flex;
     justify-content: center;
     align-items: center;
+    height: 100vh;
     padding: 10px;
     font-family: "Work Sans", sans-serif;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: #eee;
+    padding: 20px;
+    border-radius: 4px;
+    box-shadow: 0.5px 0.5px 8px 0px black;
+    width: 600px;
+    max-width: 100%;
+    header{
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        h1{
+            font-weight: bold;
+            font-size: 50px;
+        }
+        img{
+        }
+    }
+    .content{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        .question{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            .header{
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                h3{
+                    font-weight: 700;
+                    font-size: 16px;
+                }
+                img{
+                    cursor: pointer;
+                    transition: 0.5s;
+                    &:active{
+                        transform: scale(0.9);
+                    }
+                }
+            }
+            p{
+                line-height: 1.6;
+                color: gray;
+                height: 0;
+                overflow: hidden;
+                transition: 0.5s;
+            }
+            p.show{
+                height: 80px;
+            }
+        }
+    }
 }
